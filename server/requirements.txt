@@ -1,0 +1,6 @@
+pyautogui
+pyperclip
+pillow
+opencv-python
+playsound3
+pyside6

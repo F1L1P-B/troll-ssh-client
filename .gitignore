@@ -1,0 +1,9 @@
+in/*
+!in/.gitkeep
+
+server/in/*
+!server/in/.gitkeep
+server/out/*
+!server/out/.gitkeep
+
+tests/
